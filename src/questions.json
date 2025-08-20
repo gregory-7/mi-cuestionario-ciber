@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "¿Qué pilar de la tríada de la CIA se ve afectado principalmente por un ataque de ransomware?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Confidencialidad", "Integridad", "Disponibilidad", "Autenticidad"],
+      "correctAnswer": "Disponibilidad",
+      "explanation": "El ransomware cifra los datos, impidiendo el acceso a los usuarios autorizados, lo que ataca directamente la disponibilidad de la información."
+    },
+    {
+      "id": 2,
+      "question": "¿Cuál es el propósito principal de un 'hash' en el contexto de las contraseñas?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Cifrar la contraseña para su posterior descifrado", "Comprimir la contraseña para que ocupe menos espacio", "Convertir la contraseña en una cadena irreversible para su comparación", "Permitir que la contraseña se envíe en texto plano de forma segura"],
+      "correctAnswer": "Convertir la contraseña en una cadena irreversible para su comparación",
+      "explanation": "El hashing convierte la contraseña en un valor único de longitud fija que no se puede revertir, permitiendo al sistema verificar la contraseña sin tener que almacenarla en texto plano."
+    },
+    {
+      "id": 3,
+      "question": "¿Qué protocolo de red opera en la Capa 2 (Enlace de Datos) del modelo OSI?",
+      "domain": "Protocolos y Normas",
+      "level": "Básico",
+      "options": ["TCP", "IP", "MAC", "HTTP"],
+      "correctAnswer": "MAC",
+      "explanation": "Las direcciones MAC (Control de Acceso al Medio) operan en la capa 2, mientras que TCP, IP y HTTP operan en capas superiores."
+    },
+    {
+      "id": 4,
+      "question": "¿Qué es un ataque de 'phishing'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un intento de inyección de código SQL malicioso", "Un intento de engañar a una persona para que revele información confidencial", "Una inundación de paquetes SYN para denegar el servicio", "Un ataque que modifica los datos en tránsito"],
+      "correctAnswer": "Un intento de engañar a una persona para que revele información confidencial",
+      "explanation": "El phishing es una técnica de ingeniería social que usa correos electrónicos o sitios web fraudulentos para obtener información sensible como contraseñas."
+    },
+    {
+      "id": 5,
+      "question": "¿Qué herramienta se utiliza comúnmente para el análisis de tráfico de red (packet sniffing)?",
+      "domain": "Herramientas",
+      "level": "Básico",
+      "options": ["Nmap", "Wireshark", "Metasploit", "Nessus"],
+      "correctAnswer": "Wireshark",
+      "explanation": "Wireshark es un analizador de protocolo de red que permite a los usuarios capturar e inspeccionar datos en tiempo real."
+    },
+    {
+      "id": 6,
+      "question": "¿Qué es una vulnerabilidad de 'Cross-Site Scripting' (XSS)?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque para inyectar comandos SQL", "Una falla que permite a un atacante inyectar scripts maliciosos en páginas web vistas por otros usuarios", "Un ataque de denegación de servicio a través de la web", "Una vulnerabilidad que permite la escalada de privilegios en el servidor"],
+      "correctAnswer": "Una falla que permite a un atacante inyectar scripts maliciosos en páginas web vistas por otros usuarios",
+      "explanation": "El XSS permite a los atacantes insertar código del lado del cliente en páginas web, que se ejecuta en el navegador del usuario final."
+    },
+    {
+      "id": 7,
+      "question": "¿Qué distingue a un 'gusano' de un 'virus'?",
+      "domain": "Análisis Forense",
+      "level": "Intermedio",
+      "options": ["Un gusano se propaga por la red sin intervención humana, mientras que un virus requiere un host para replicarse", "Un gusano cifra los archivos, un virus los borra", "Un gusano solo afecta a archivos de texto, un virus a ejecutables", "Un gusano requiere de un sistema operativo Linux para funcionar"],
+      "correctAnswer": "Un gusano se propaga por la red sin intervención humana, mientras que un virus requiere un host para replicarse",
+      "explanation": "La diferencia clave es que los gusanos son autónomos y pueden auto-propagarse, mientras que los virus se adhieren a un archivo o programa anfitrión y necesitan que el usuario lo ejecute."
+    },
+    {
+      "id": 8,
+      "question": "En el contexto de un pentesting, ¿qué significa 'reconocimiento pasivo'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Escanear puertos del objetivo sin autorización", "Recopilar información de fuentes públicas sin interactuar directamente con el objetivo", "Inyectar código malicioso para ver la respuesta del servidor", "Usar fuerza bruta para adivinar contraseñas"],
+      "correctAnswer": "Recopilar información de fuentes públicas sin interactuar directamente con el objetivo",
+      "explanation": "El reconocimiento pasivo implica el uso de herramientas como buscadores, redes sociales o bases de datos públicas para obtener información sin alertar al objetivo."
+    },
+    {
+      "id": 9,
+      "question": "¿Qué es un 'Sistema de Detección de Intrusos' (IDS)?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un software que bloquea el tráfico malicioso", "Un sistema que previene la entrada de virus en la red", "Un dispositivo que monitorea la red para detectar actividades sospechosas y genera alertas", "Un sistema que encripta todo el tráfico de red"],
+      "correctAnswer": "Un dispositivo que monitorea la red para detectar actividades sospechosas y genera alertas",
+      "explanation": "Un IDS es una herramienta pasiva que detecta y alerta sobre actividades maliciosas o violaciones de políticas, sin tomar acción para bloquearlas."
+    },
+    {
+      "id": 10,
+      "question": "En el análisis forense, ¿qué es la 'cadena de custodia'?",
+      "domain": "Análisis Forense",
+      "level": "Difícil",
+      "options": ["La secuencia de comandos utilizados para el análisis", "La documentación cronológica que rastrea la evidencia digital desde la recolección hasta su presentación en la corte", "La jerarquía de permisos en un sistema de archivos", "El proceso de encriptación de la evidencia para su transporte"],
+      "correctAnswer": "La documentación cronológica que rastrea la evidencia digital desde la recolección hasta su presentación en la corte",
+      "explanation": "La cadena de custodia es un registro detallado que prueba que la evidencia digital no ha sido alterada, manipulada o manipulada desde que fue recolectada."
+    },
+    {
+      "id": 11,
+      "question": "¿Qué es una 'amenaza persistente avanzada' (APT)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un ataque de fuerza bruta que usa diccionarios", "Un ataque sofisticado y prolongado, generalmente llevado a cabo por un grupo con grandes recursos", "Un ataque que afecta a la capa física de una red", "Una vulnerabilidad de día cero en un software muy popular"],
+      "correctAnswer": "Un ataque sofisticado y prolongado, generalmente llevado a cabo por un grupo con grandes recursos",
+      "explanation": "Las APTs son ataques cibernéticos complejos que se infiltran en una red y permanecen sin ser detectados durante mucho tiempo para robar información."
+    },
+    {
+      "id": 12,
+      "question": "¿Qué herramienta de pentesting se usa para el escaneo de puertos y la detección de servicios?",
+      "domain": "Herramientas",
+      "level": "Básico",
+      "options": ["Wireshark", "Burp Suite", "Nmap", "Maltego"],
+      "correctAnswer": "Nmap",
+      "explanation": "Nmap es una herramienta de código abierto que se utiliza para escanear redes y descubrir hosts y servicios en ejecución."
+    },
+    {
+      "id": 13,
+      "question": "¿Qué diferencia hay entre 'cifrado simétrico' y 'asimétrico'?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["El cifrado simétrico usa dos claves, el asimétrico solo una", "El cifrado simétrico usa la misma clave para cifrar y descifrar, el asimétrico usa una clave pública y una privada", "El cifrado asimétrico es más rápido que el simétrico", "El cifrado asimétrico solo se usa para la comunicación por Internet"],
+      "correctAnswer": "El cifrado simétrico usa la misma clave para cifrar y descifrar, el asimétrico usa una clave pública y una privada",
+      "explanation": "La principal diferencia es el número de claves. El cifrado simétrico es más rápido, mientras que el asimétrico es más seguro para el intercambio de claves."
+    },
+    {
+      "id": 14,
+      "question": "¿Qué es una 'puerta trasera' (backdoor)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un puerto de red con una configuración de seguridad incorrecta", "Una vulnerabilidad de un sistema que permite la escalada de privilegios", "Un método encubierto para omitir la seguridad normal y obtener acceso a un sistema", "Una herramienta de pentesting que se usa para escanear vulnerabilidades"],
+      "correctAnswer": "Un método encubierto para omitir la seguridad normal y obtener acceso a un sistema",
+      "explanation": "Una puerta trasera es una ruta secreta en un programa o sistema que permite a un atacante eludir los controles de seguridad normales para obtener acceso."
+    },
+    {
+      "id": 15,
+      "question": "¿Qué tipo de ataque web explota una falta de validación de la entrada del usuario, permitiendo que un atacante altere las consultas a la base de datos?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Cross-Site Scripting (XSS)", "Cross-Site Request Forgery (CSRF)", "Inyección SQL (SQL Injection)", "Denegación de servicio (DoS)"],
+      "correctAnswer": "Inyección SQL (SQL Injection)",
+      "explanation": "La inyección SQL permite a un atacante manipular las consultas a la base de datos a través de campos de entrada, lo que puede resultar en el robo, alteración o eliminación de datos."
+    },
+    {
+      "id": 16,
+      "question": "¿Qué es la 'confidencialidad' en la tríada de la CIA?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Asegurar que los datos sean accesibles cuando se necesiten", "Proteger la información del acceso y la divulgación no autorizados", "Asegurar que los datos no puedan ser modificados sin autorización", "Garantizar que los datos no se pierdan"],
+      "correctAnswer": "Proteger la información del acceso y la divulgación no autorizados",
+      "explanation": "La confidencialidad es la propiedad de los datos que garantiza que solo las personas autorizadas pueden acceder a ellos. Se protege con cifrado y control de acceso."
+    },
+    {
+      "id": 17,
+      "question": "¿Qué es un 'exploit'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un código que detecta vulnerabilidades en un sistema", "Un software que analiza el tráfico de red", "Una pieza de software, datos o secuencia de comandos que toma ventaja de una vulnerabilidad para causar un comportamiento inesperado", "Una técnica para engañar a los usuarios para que revelen información"],
+      "correctAnswer": "Una pieza de software, datos o secuencia de comandos que toma ventaja de una vulnerabilidad para causar un comportamiento inesperado",
+      "explanation": "Un exploit es un código malicioso que utiliza una vulnerabilidad conocida para comprometer un sistema, obtener acceso o ejecutar comandos."
+    },
+    {
+      "id": 18,
+      "question": "¿Qué fase de la respuesta a incidentes se centra en eliminar la causa raíz del incidente?",
+      "domain": "Análisis Forense",
+      "level": "Intermedio",
+      "options": ["Detección", "Contención", "Erradicación", "Recuperación"],
+      "correctAnswer": "Erradicación",
+      "explanation": "La erradicación es la fase donde se elimina la causa raíz del problema para que no se vuelva a repetir el incidente. La contención se enfoca en limitar el daño."
+    },
+    {
+      "id": 19,
+      "question": "¿Qué es un 'ransomware'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un tipo de virus que roba contraseñas", "Un software malicioso que cifra los archivos de una víctima y exige un pago para descifrarlos", "Un ataque que sobrecarga un servidor", "Un programa que monitorea secretamente la actividad del usuario"],
+      "correctAnswer": "Un software malicioso que cifra los archivos de una víctima y exige un pago para descifrarlos",
+      "explanation": "El ransomware es un tipo de malware que cifra los archivos de un usuario y demanda un rescate (ransom) para liberarlos."
+    },
+    {
+      "id": 20,
+      "question": "¿Qué es la 'ingeniería social'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["El uso de malware avanzado para hackear sistemas", "El uso de la persuasión y la manipulación para obtener acceso o información", "El estudio de la forma en que las personas usan las redes sociales", "La técnica de analizar el código de los programas"],
+      "correctAnswer": "El uso de la persuasión y la manipulación para obtener acceso o información",
+      "explanation": "La ingeniería social es el arte de manipular a las personas para que revelen información confidencial, a menudo a través del engaño."
+    },
+    {
+      "id": 21,
+      "question": "¿Cuál es la función principal de un firewall?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Prevenir ataques de fuerza bruta", "Bloquear el tráfico malicioso y filtrar el tráfico legítimo", "Analizar el código de programas maliciosos", "Cifrar el tráfico de red saliente"],
+      "correctAnswer": "Bloquear el tráfico malicioso y filtrar el tráfico legítimo",
+      "explanation": "Un firewall actúa como una barrera de seguridad entre dos redes (como tu red local e Internet) que controla el tráfico entrante y saliente basándose en un conjunto de reglas."
+    },
+    {
+      "id": 22,
+      "question": "En el pentesting web, ¿qué es la 'enumeración de subdominios'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque para tomar el control de subdominios", "El proceso de encontrar todos los subdominios válidos de un dominio objetivo", "Una técnica para cifrar subdominios", "Una técnica para inyectar código malicioso en subdominios"],
+      "correctAnswer": "El proceso de encontrar todos los subdominios válidos de un dominio objetivo",
+      "explanation": "La enumeración de subdominios es la fase de reconocimiento donde se buscan subdominios (ej. blog.empresa.com, dev.empresa.com) que pueden contener servicios o vulnerabilidades."
+    },
+    {
+      "id": 23,
+      "question": "¿Qué es un 'ataque de día cero' (zero-day)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Difícil",
+      "options": ["Un ataque que ocurre a las 12:00 am", "Una vulnerabilidad de seguridad que es desconocida para el desarrollador y el público, y por lo tanto, no hay un parche disponible", "Un ataque que afecta a servidores con un tiempo de inactividad de cero días", "Un ataque que ocurre justo después de que se lanza un parche de seguridad"],
+      "correctAnswer": "Una vulnerabilidad de seguridad que es desconocida para el desarrollador y el público, y por lo tanto, no hay un parche disponible",
+      "explanation": "Un ataque de día cero explota una vulnerabilidad desconocida, dando a los desarrolladores 'cero días' para preparar un parche. Son muy peligrosos."
+    },
+    {
+      "id": 24,
+      "question": "¿Qué herramienta de análisis forense se usa para crear una copia bit a bit de un disco duro?",
+      "domain": "Análisis Forense",
+      "level": "Intermedio",
+      "options": ["Volatility", "Autopsy", "EnCase", "dd (data duplicator)"],
+      "correctAnswer": "dd (data duplicator)",
+      "explanation": "La herramienta de línea de comandos 'dd' en sistemas tipo Unix es una forma común de crear una imagen forense exacta de un disco o partición para su posterior análisis."
+    },
+    {
+      "id": 25,
+      "question": "¿Qué es un 'privilegio de elevación'?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un proceso para conceder permisos a un usuario de red", "Una técnica para eliminar los privilegios de un usuario", "Una vulnerabilidad que permite a un atacante obtener un nivel de acceso superior al que tiene", "Un método para reducir la superficie de ataque de un sistema"],
+      "correctAnswer": "Una vulnerabilidad que permite a un atacante obtener un nivel de acceso superior al que tiene",
+      "explanation": "La escalada de privilegios es cuando un atacante, que ya tiene cierto acceso a un sistema, explota una vulnerabilidad para obtener un nivel de acceso superior, por ejemplo, de usuario normal a administrador."
+    },
+    {
+      "id": 26,
+      "question": "¿Qué es un 'ataque Man-in-the-Middle' (MitM)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un ataque donde el atacante se coloca entre dos partes que se comunican para interceptar y/o alterar la comunicación", "Un ataque para obtener privilegios de administrador en un sistema", "Un ataque de fuerza bruta contra contraseñas", "Un ataque que se dirige a la red social de una víctima"],
+      "correctAnswer": "Un ataque donde el atacante se coloca entre dos partes que se comunican para interceptar y/o alterar la comunicación",
+      "explanation": "En un ataque MitM, un atacante se interpone en la comunicación entre dos partes legítimas para robar o modificar datos sin que ninguna de ellas lo sepa."
+    },
+    {
+      "id": 27,
+      "question": "¿Qué herramienta de seguridad se usa para la prueba de penetración y explotación de vulnerabilidades?",
+      "domain": "Herramientas",
+      "level": "Intermedio",
+      "options": ["Nmap", "Wireshark", "Metasploit", "Nessus"],
+      "correctAnswer": "Metasploit",
+      "explanation": "Metasploit es un framework de pruebas de penetración que proporciona herramientas y exploits para probar la seguridad de sistemas."
+    },
+    {
+      "id": 28,
+      "question": "¿Qué es la 'criptografía de clave pública'?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un sistema que usa una sola clave para cifrar y descifrar", "Un sistema que usa una clave pública para cifrar y una clave privada para descifrar", "Un sistema de cifrado que solo funciona en redes locales", "Un algoritmo de cifrado que es muy rápido y simple"],
+      "correctAnswer": "Un sistema que usa una clave pública para cifrar y una clave privada para descifrar",
+      "explanation": "La criptografía de clave pública, también conocida como criptografía asimétrica, utiliza un par de claves. La clave pública se puede compartir, mientras que la clave privada se mantiene en secreto."
+    },
+    {
+      "id": 29,
+      "question": "En el contexto de la 'tríada de la CIA', ¿qué es la 'integridad'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Garantizar que los datos sean accesibles cuando se necesiten", "Proteger la información del acceso no autorizado", "Asegurar que los datos sean precisos y no puedan ser alterados sin autorización", "Garantizar que los datos estén disponibles en todo momento"],
+      "correctAnswer": "Asegurar que los datos sean precisos y no puedan ser alterados sin autorización",
+      "explanation": "La integridad se refiere a la protección de los datos contra la modificación o manipulación no autorizada. Se puede garantizar mediante el uso de hashes o firmas digitales."
+    },
+    {
+      "id": 30,
+      "question": "¿Qué es una 'amenaza interna'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un ataque de un hacker externo", "Una vulnerabilidad de seguridad en el software interno", "Una amenaza proveniente de dentro de la organización, como un empleado, contratista o socio", "Un ataque de un competidor externo"],
+      "correctAnswer": "Una amenaza proveniente de dentro de la organización, como un empleado, contratista o socio",
+      "explanation": "Una amenaza interna es una amenaza de seguridad que se origina desde el interior de una organización, a diferencia de una amenaza externa."
+    },
+    {
+      "id": 31,
+      "question": "¿Qué es un 'ataque de fuerza bruta'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un ataque que utiliza fuerza física para entrar en un centro de datos", "Un intento sistemático de adivinar una contraseña, probando todas las combinaciones posibles", "Un ataque que sobrecarga un servidor con tráfico", "Un ataque que modifica el código de un programa"],
+      "correctAnswer": "Un intento sistemático de adivinar una contraseña, probando todas las combinaciones posibles",
+      "explanation": "Un ataque de fuerza bruta es un método de prueba y error que se utiliza para adivinar contraseñas, claves de cifrado o nombres de usuario."
+    },
+    {
+      "id": 32,
+      "question": "¿Qué herramienta de análisis forense se utiliza para analizar la memoria volátil de un sistema?",
+      "domain": "Análisis Forense",
+      "level": "Difícil",
+      "options": ["Autopsy", "Volatility Framework", "EnCase", "FTK Imager"],
+      "correctAnswer": "Volatility Framework",
+      "explanation": "Volatility es una herramienta de código abierto para el análisis de la memoria RAM, que permite a los investigadores examinar el estado de un sistema en el momento en que se tomó una imagen de memoria."
+    },
+    {
+      "id": 33,
+      "question": "¿Qué es un 'honeypot'?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un sistema de encriptación muy seguro", "Un sistema de seguridad diseñado para atraer, atrapar y estudiar a los atacantes", "Una herramienta para analizar el tráfico de red", "Una base de datos de contraseñas seguras"],
+      "correctAnswer": "Un sistema de seguridad diseñado para atraer, atrapar y estudiar a los atacantes",
+      "explanation": "Un honeypot es un sistema o servicio señuelo diseñado para parecer vulnerable y atraer a los atacantes. Permite a los analistas de seguridad estudiar sus métodos y tácticas."
+    },
+    {
+      "id": 34,
+      "question": "¿Qué tipo de ataque web explota la confianza que un sitio web tiene en el navegador de un usuario autenticado para realizar acciones no autorizadas?",
+      "domain": "Pentesting Web",
+      "level": "Difícil",
+      "options": ["XSS (Cross-Site Scripting)", "SQL Injection", "CSRF (Cross-Site Request Forgery)", "Man-in-the-Middle"],
+      "correctAnswer": "CSRF (Cross-Site Request Forgery)",
+      "explanation": "En un ataque CSRF, un atacante engaña al navegador de un usuario para que envíe una solicitud HTTP a un sitio web en el que el usuario está autenticado, lo que puede resultar en la ejecución de acciones no deseadas."
+    },
+    {
+      "id": 35,
+      "question": "¿Qué es un 'sniffer' de red?",
+      "domain": "Herramientas",
+      "level": "Básico",
+      "options": ["Un software que bloquea la conexión a Internet", "Un dispositivo de red que filtra el tráfico", "Un programa que captura y analiza paquetes de datos que fluyen a través de una red", "Un tipo de malware que roba contraseñas"],
+      "correctAnswer": "Un programa que captura y analiza paquetes de datos que fluyen a través de una red",
+      "explanation": "Un sniffer de red es una herramienta, como Wireshark, que captura y permite la inspección del tráfico de red que pasa por una interfaz. Es útil para el diagnóstico de problemas de red y el análisis de seguridad."
+    },
+    {
+      "id": 36,
+      "question": "¿Qué fase de un 'pentest' incluye el escaneo de puertos, la enumeración de servicios y la identificación de vulnerabilidades?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Reconocimiento pasivo", "Explotación", "Análisis de vulnerabilidades", "Post-explotación"],
+      "correctAnswer": "Análisis de vulnerabilidades",
+      "explanation": "El análisis de vulnerabilidades es la fase en la que, una vez que se ha obtenido información del objetivo, se buscan activamente puntos débiles o fallas que puedan ser explotadas."
+    },
+    {
+      "id": 37,
+      "question": "¿Qué protocolo se utiliza para asegurar la comunicación en el navegador, indicado por 'https://'?",
+      "domain": "Protocolos y Normas",
+      "level": "Básico",
+      "options": ["HTTP", "SSL/TLS", "FTP", "DNS"],
+      "correctAnswer": "SSL/TLS",
+      "explanation": "HTTPS (Hypertext Transfer Protocol Secure) utiliza SSL (Secure Sockets Layer) o su sucesor, TLS (Transport Layer Security), para cifrar la comunicación entre el navegador y el servidor."
+    },
+    {
+      "id": 38,
+      "question": "¿Qué es un 'rootkit'?",
+      "domain": "Análisis Forense",
+      "level": "Difícil",
+      "options": ["Una herramienta que busca archivos root en un sistema", "Un tipo de malware diseñado para dar a un atacante acceso de nivel de administrador y ocultar su presencia", "Una técnica de cifrado de archivos", "Un tipo de firewall para servidores Linux"],
+      "correctAnswer": "Un tipo de malware diseñado para dar a un atacante acceso de nivel de administrador y ocultar su presencia",
+      "explanation": "Un rootkit es un conjunto de herramientas de software que permite a un usuario malicioso mantener el acceso a un sistema y ocultar su actividad, a menudo a nivel de 'root' o administrador."
+    },
+    {
+      "id": 39,
+      "question": "¿Qué es una 'amenaza de día cero'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Difícil",
+      "options": ["Una vulnerabilidad que es parcheada el mismo día que es descubierta", "Una vulnerabilidad desconocida para el fabricante", "Un ataque que afecta a servidores con un tiempo de inactividad de cero días", "Un ataque que ocurre justo después de que se lanza un parche"],
+      "correctAnswer": "Una vulnerabilidad desconocida para el fabricante",
+      "explanation": "Un ataque de día cero explota una vulnerabilidad de software que aún no es conocida por el proveedor del software, lo que significa que no hay un parche disponible."
+    },
+    {
+      "id": 40,
+      "question": "En la criptografía asimétrica, ¿qué clave se usa para cifrar un mensaje y cuál se usa para descifrarlo?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Difícil",
+      "options": ["La clave pública para cifrar y la clave privada para descifrar", "La clave privada para cifrar y la clave pública para descifrar", "La misma clave para ambos", "Dos claves privadas diferentes para cada operación"],
+      "correctAnswer": "La clave pública para cifrar y la clave privada para descifrar",
+      "explanation": "Con la criptografía asimétrica, cualquier persona puede usar la clave pública de un destinatario para cifrar un mensaje, pero solo el destinatario con la clave privada correspondiente puede descifrarlo."
+    },
+    {
+      "id": 41,
+      "question": "¿Qué es 'pharming'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Una variación del phishing que usa mensajes de texto", "Un tipo de ataque que desvía el tráfico web de un usuario a un sitio falso", "Una técnica para escanear puertos de un servidor", "El proceso de creación de un honeypot"],
+      "correctAnswer": "Un tipo de ataque que desvía el tráfico web de un usuario a un sitio falso",
+      "explanation": "El pharming es un ataque cibernético que redirige a los usuarios de un sitio web legítimo a uno falso, incluso si escriben la dirección URL correcta."
+    },
+    {
+      "id": 42,
+      "question": "¿Cuál es la principal diferencia entre un 'virus' y un 'troyano'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un virus se replica, un troyano no", "Un virus no requiere un host, un troyano sí", "Un troyano es siempre visible para el usuario", "Un virus no necesita la intervención del usuario"],
+      "correctAnswer": "Un virus se replica, un troyano no",
+      "explanation": "Un virus se replica a sí mismo al infectar otros archivos. Un troyano, por otro lado, es un software que parece legítimo pero que contiene código malicioso; no se replica por sí solo."
+    },
+    {
+      "id": 43,
+      "question": "¿Qué es la 'superficie de ataque' (attack surface)?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Difícil",
+      "options": ["El número de vulnerabilidades de un sistema", "El número de ataques que puede soportar un sistema", "La suma de todos los puntos posibles donde un atacante no autorizado puede entrar o extraer datos de un sistema", "La velocidad a la que se puede lanzar un ataque a un sistema"],
+      "correctAnswer": "La suma de todos los puntos posibles donde un atacante no autorizado puede entrar o extraer datos de un sistema",
+      "explanation": "La superficie de ataque incluye todos los puntos de entrada, interfaces y códigos que pueden ser usados por un atacante para comprometer la seguridad de un sistema. Reducirla es un objetivo clave en la seguridad."
+    },
+    {
+      "id": 44,
+      "question": "¿Qué tipo de ataque web explota una falta de validación de entrada, permitiendo a un atacante acceder a directorios y archivos fuera del directorio raíz de la aplicación?",
+      "domain": "Pentesting Web",
+      "level": "Difícil",
+      "options": ["Inyección SQL", "Directory Traversal", "XSS", "CSRF"],
+      "correctAnswer": "Directory Traversal",
+      "explanation": "El ataque de 'Directory Traversal' (también conocido como Path Traversal) permite a un atacante leer archivos arbitrarios en un servidor web, a menudo a través de secuencias como '.. /' en la URL."
+    },
+    {
+      "id": 45,
+      "question": "¿Qué es 'OSINT'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Una herramienta de escaneo de vulnerabilidades", "Inteligencia de Fuente Abierta, el proceso de recopilar información de fuentes públicas", "Un ataque de denegación de servicio", "Un tipo de virus que afecta a los sistemas operativos"],
+      "correctAnswer": "Inteligencia de Fuente Abierta, el proceso de recopilar información de fuentes públicas",
+      "explanation": "OSINT (Open Source Intelligence) es el proceso de recopilar información de fuentes de acceso público, como redes sociales, foros o bases de datos, para la investigación y el análisis de amenazas."
+    },
+    {
+      "id": 46,
+      "question": "¿Qué es 'splogging'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque de denegación de servicio que usa blogs", "La creación de blogs falsos para distribuir spam o malware", "Una vulnerabilidad en un CMS (Sistema de Gestión de Contenidos)", "La inyección de código malicioso en comentarios de blogs"],
+      "correctAnswer": "La creación de blogs falsos para distribuir spam o malware",
+      "explanation": "El 'splogging' es una forma de spam que utiliza blogs falsos creados automáticamente para publicar contenido irrelevante y enlaces a sitios web maliciosos."
+    },
+    {
+      "id": 47,
+      "question": "¿Qué es el 'hard-coding' de contraseñas?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Difícil",
+      "options": ["El uso de contraseñas muy fuertes", "El almacenamiento de contraseñas en archivos de texto plano", "La incrustación de contraseñas directamente en el código fuente de una aplicación", "El uso de un algoritmo de hashing muy lento"],
+      "correctAnswer": "La incrustación de contraseñas directamente en el código fuente de una aplicación",
+      "explanation": "El 'hard-coding' de contraseñas es una práctica de seguridad muy pobre. Si el código fuente se hace público, la contraseña se expone directamente a los atacantes."
+    },
+    {
+      "id": 48,
+      "question": "¿Qué es un 'gusano'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un tipo de malware que se adjunta a otro programa para replicarse", "Un programa que monitorea la actividad del usuario en línea", "Un software malicioso que se replica a sí mismo y se propaga de forma autónoma a través de redes", "Un programa que encripta archivos"],
+      "correctAnswer": "Un software malicioso que se replica a sí mismo y se propaga de forma autónoma a través de redes",
+      "explanation": "A diferencia de un virus, un gusano no necesita un programa anfitrión para propagarse. Explota las vulnerabilidades de la red para infectar otros sistemas de forma autónoma."
+    },
+    {
+      "id": 49,
+      "question": "En la respuesta a incidentes, ¿qué es la 'contención'?",
+      "domain": "Análisis Forense",
+      "level": "Intermedio",
+      "options": ["El proceso de documentar el incidente", "La fase de investigar la causa raíz del incidente", "El proceso de aislar el sistema afectado para evitar que el ataque se propague", "La fase de recuperar los datos perdidos"],
+      "correctAnswer": "El proceso de aislar el sistema afectado para evitar que el ataque se propague",
+      "explanation": "La contención es un paso crítico en la respuesta a incidentes que busca limitar el daño y evitar que el ataque se extienda a otros sistemas."
+    },
+    {
+      "id": 50,
+      "question": "¿Qué herramienta de seguridad se utiliza para escanear vulnerabilidades en aplicaciones web?",
+      "domain": "Herramientas",
+      "level": "Intermedio",
+      "options": ["Wireshark", "Nmap", "Burp Suite", "Volatility"],
+      "correctAnswer": "Burp Suite",
+      "explanation": "Burp Suite es un software integrado para la prueba de penetración de aplicaciones web. Permite el escaneo, interceptación y modificación de peticiones HTTP."
+    },
+    {
+      "id": 51,
+      "question": "¿Qué es el 'Cross-Site Request Forgery' (CSRF)?",
+      "domain": "Pentesting Web",
+      "level": "Difícil",
+      "options": ["Un ataque para robar cookies de sesión", "Una vulnerabilidad que permite a un atacante inyectar scripts en una página web", "Un ataque que engaña al navegador de un usuario para que realice acciones no autorizadas en un sitio web", "Una vulnerabilidad que permite a un atacante acceder a directorios fuera de la carpeta raíz"],
+      "correctAnswer": "Un ataque que engaña al navegador de un usuario para que realice acciones no autorizadas en un sitio web",
+      "explanation": "En un ataque CSRF, un atacante obliga a un usuario autenticado a enviar una solicitud a un sitio web en su nombre, sin que el usuario sea consciente."
+    },
+    {
+      "id": 52,
+      "question": "¿Qué norma de seguridad de la información establece los requisitos para un sistema de gestión de seguridad de la información (SGSI)?",
+      "domain": "Protocolos y Normas",
+      "level": "Intermedio",
+      "options": ["ISO 27001", "PCI DSS", "GDPR", "HIPAA"],
+      "correctAnswer": "ISO 27001",
+      "explanation": "La norma ISO/IEC 27001 es un estándar internacional para la gestión de la seguridad de la información, que proporciona un marco para establecer, implementar, mantener y mejorar un SGSI."
+    },
+    {
+      "id": 53,
+      "question": "¿Qué es la 'autenticación de dos factores' (2FA)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Una contraseña que cambia cada dos minutos", "Un método de seguridad que requiere dos formas diferentes de verificación para acceder a una cuenta", "El uso de dos contraseñas para una sola cuenta", "Una técnica de cifrado que utiliza dos claves"],
+      "correctAnswer": "Un método de seguridad que requiere dos formas diferentes de verificación para acceder a una cuenta",
+      "explanation": "La 2FA requiere dos factores de autenticación, como algo que sabes (contraseña) y algo que tienes (un código de un teléfono móvil), para verificar tu identidad."
+    },
+    {
+      "id": 54,
+      "question": "¿Qué es un 'proxy' de red?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un dispositivo que conecta dos redes diferentes", "Un servidor que actúa como intermediario para las solicitudes de los clientes a otros servidores", "Un tipo de malware que se propaga a través de la red", "Un protocolo de red para la transferencia de archivos"],
+      "correctAnswer": "Un servidor que actúa como intermediario para las solicitudes de los clientes a otros servidores",
+      "explanation": "Un proxy puede mejorar la seguridad al ocultar la dirección IP del cliente y filtrar el tráfico malicioso, o puede usarse para monitorear la actividad de la red."
+    },
+    {
+      "id": 55,
+      "question": "¿Qué es un 'ataque de diccionario'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque que utiliza palabras de un diccionario para adivinar una contraseña", "Un ataque para robar diccionarios de datos", "Una técnica de cifrado que utiliza palabras del diccionario", "Un ataque que encripta los datos con palabras aleatorias"],
+      "correctAnswer": "Un ataque que utiliza palabras de un diccionario para adivinar una contraseña",
+      "explanation": "Un ataque de diccionario es una forma de ataque de fuerza bruta que se limita a probar contraseñas que son palabras comunes o frases predefinidas de un diccionario."
+    },
+    {
+      "id": 56,
+      "question": "¿Qué es un 'spyware'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un software que encripta archivos para un rescate", "Un software malicioso que se propaga a través de la red", "Un software que monitorea y recopila la actividad del usuario sin su conocimiento", "Un tipo de virus que afecta a las bases de datos"],
+      "correctAnswer": "Un software que monitorea y recopila la actividad del usuario sin su conocimiento",
+      "explanation": "El spyware está diseñado para espiar la actividad del usuario, como las pulsaciones de teclas, los sitios web visitados y otra información confidencial."
+    },
+    {
+      "id": 57,
+      "question": "En el análisis forense de la memoria RAM, ¿qué es 'Volatilidad'?",
+      "domain": "Análisis Forense",
+      "level": "Difícil",
+      "options": ["Una herramienta para analizar archivos de disco", "Una propiedad de los datos que se borran cuando el sistema se apaga", "Una técnica para recuperar archivos borrados", "El estado de ánimo del investigador forense"],
+      "correctAnswer": "Una propiedad de los datos que se borran cuando el sistema se apaga",
+      "explanation": "La 'volatilidad' se refiere a la naturaleza temporal de los datos en la memoria RAM, que se pierde cuando el sistema se apaga. El análisis forense de la memoria volátil busca capturar estos datos antes de que se pierdan."
+    },
+    {
+      "id": 58,
+      "question": "¿Qué es 'PCI DSS'?",
+      "domain": "Protocolos y Normas",
+      "level": "Intermedio",
+      "options": ["Una norma de seguridad para aplicaciones web", "Un estándar de seguridad de datos para organizaciones que manejan tarjetas de pago", "Un protocolo de encriptación", "Una norma para la protección de la información de salud"],
+      "correctAnswer": "Un estándar de seguridad de datos para organizaciones que manejan tarjetas de pago",
+      "explanation": "El Estándar de Seguridad de Datos para la Industria de Tarjetas de Pago (PCI DSS) es un conjunto de normas que todas las empresas que aceptan, procesan, almacenan o transmiten información de tarjetas de crédito deben cumplir."
+    },
+    {
+      "id": 59,
+      "question": "¿Qué es la 'triangulación' en el análisis forense?",
+      "domain": "Análisis Forense",
+      "level": "Difícil",
+      "options": ["El uso de tres herramientas para el análisis de una misma evidencia", "El proceso de comparar y contrastar tres fuentes de datos diferentes para verificar la información", "El uso de la triangulación de señales para rastrear la ubicación de un atacante", "La técnica de romper una cadena de custodia"],
+      "correctAnswer": "El proceso de comparar y contrastar tres fuentes de datos diferentes para verificar la información",
+      "explanation": "La triangulación es una técnica de análisis que implica el uso de múltiples fuentes de evidencia para corroborar un hallazgo y aumentar la certeza del mismo."
+    },
+    {
+      "id": 60,
+      "question": "¿Qué es un 'ataque de fuerza bruta'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque que utiliza fuerza física para acceder a un servidor", "Un ataque que sobrecarga un servidor con peticiones", "Un método de prueba y error para adivinar contraseñas o claves", "Un ataque que modifica el código de una página web"],
+      "correctAnswer": "Un método de prueba y error para adivinar contraseñas o claves",
+      "explanation": "Un ataque de fuerza bruta es un intento sistemático y exhaustivo de probar cada combinación posible de caracteres hasta que se encuentra la correcta."
+    },
+    {
+      "id": 61,
+      "question": "¿Qué es un 'sniffer' de red?",
+      "domain": "Herramientas",
+      "level": "Básico",
+      "options": ["Un software que bloquea la conexión a Internet", "Un dispositivo de red que filtra el tráfico", "Un programa que captura y analiza paquetes de datos que fluyen a través de una red", "Un tipo de malware que roba contraseñas"],
+      "correctAnswer": "Un programa que captura y analiza paquetes de datos que fluyen a través de una red",
+      "explanation": "Un sniffer de red es una herramienta, como Wireshark, que captura y permite la inspección del tráfico de red que pasa por una interfaz. Es útil para el diagnóstico de problemas de red y el análisis de seguridad."
+    },
+    {
+      "id": 62,
+      "question": "¿Qué es un 'honeypot'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un sistema de encriptación muy seguro", "Un sistema de seguridad diseñado para atraer, atrapar y estudiar a los atacantes", "Una herramienta para analizar el tráfico de red", "Una base de datos de contraseñas seguras"],
+      "correctAnswer": "Un sistema de seguridad diseñado para atraer, atrapar y estudiar a los atacantes",
+      "explanation": "Un honeypot es un sistema o servicio señuelo diseñado para parecer vulnerable y atraer a los atacantes. Permite a los analistas de seguridad estudiar sus métodos y tácticas."
+    },
+    {
+      "id": 63,
+      "question": "¿Qué fase de la respuesta a incidentes se centra en eliminar la causa raíz del incidente?",
+      "domain": "Análisis Forense",
+      "level": "Intermedio",
+      "options": ["Detección", "Contención", "Erradicación", "Recuperación"],
+      "correctAnswer": "Erradicación",
+      "explanation": "La erradicación es la fase donde se elimina la causa raíz del problema para que no se vuelva a repetir el incidente. La contención se enfoca en limitar el daño."
+    },
+    {
+      "id": 64,
+      "question": "¿Qué es la 'ingeniería social'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["El uso de malware avanzado para hackear sistemas", "El uso de la persuasión y la manipulación para obtener acceso o información", "El estudio de la forma en que las personas usan las redes sociales", "La técnica de analizar el código de los programas"],
+      "correctAnswer": "El uso de la persuasión y la manipulación para obtener acceso o información",
+      "explanation": "La ingeniería social es el arte de manipular a las personas para que revelen información confidencial, a menudo a través del engaño."
+    },
+    {
+      "id": 65,
+      "question": "¿Qué es un 'ataque Man-in-the-Middle' (MitM)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un ataque donde el atacante se coloca entre dos partes que se comunican para interceptar y/o alterar la comunicación", "Un ataque para obtener privilegios de administrador en un sistema", "Un ataque de fuerza bruta contra contraseñas", "Un ataque que se dirige a la red social de una víctima"],
+      "correctAnswer": "Un ataque donde el atacante se coloca entre dos partes que se comunican para interceptar y/o alterar la comunicación",
+      "explanation": "En un ataque MitM, un atacante se interpone en la comunicación entre dos partes legítimas para robar o modificar datos sin que ninguna de ellas lo sepa."
+    },
+    {
+      "id": 66,
+      "question": "¿Qué protocolo se utiliza para asegurar la comunicación en el navegador, indicado por 'https://'?",
+      "domain": "Protocolos y Normas",
+      "level": "Básico",
+      "options": ["HTTP", "SSL/TLS", "FTP", "DNS"],
+      "correctAnswer": "SSL/TLS",
+      "explanation": "HTTPS (Hypertext Transfer Protocol Secure) utiliza SSL (Secure Sockets Layer) o su sucesor, TLS (Transport Layer Security), para cifrar la comunicación entre el navegador y el servidor."
+    },
+    {
+      "id": 67,
+      "question": "¿Qué es la 'criptografía de clave pública'?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un sistema que usa una sola clave para cifrar y descifrar", "Un sistema que usa una clave pública para cifrar y una clave privada para descifrar", "Un sistema de cifrado que solo funciona en redes locales", "Un algoritmo de cifrado que es muy rápido y simple"],
+      "correctAnswer": "Un sistema que usa una clave pública para cifrar y una clave privada para descifrar",
+      "explanation": "La criptografía de clave pública, también conocida como criptografía asimétrica, utiliza un par de claves. La clave pública se puede compartir, mientras que la clave privada se mantiene en secreto."
+    },
+    {
+      "id": 68,
+      "question": "¿Qué es un 'exploit'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un código que detecta vulnerabilidades en un sistema", "Un software que analiza el tráfico de red", "Una pieza de software, datos o secuencia de comandos que toma ventaja de una vulnerabilidad para causar un comportamiento inesperado", "Una técnica para engañar a los usuarios para que revelen información"],
+      "correctAnswer": "Una pieza de software, datos o secuencia de comandos que toma ventaja de una vulnerabilidad para causar un comportamiento inesperado",
+      "explanation": "Un exploit es un código malicioso que utiliza una vulnerabilidad conocida para comprometer un sistema, obtener acceso o ejecutar comandos."
+    },
+    {
+      "id": 69,
+      "question": "En el contexto de la 'tríada de la CIA', ¿qué es la 'integridad'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Garantizar que los datos sean accesibles cuando se necesiten", "Proteger la información del acceso no autorizado", "Asegurar que los datos sean precisos y no puedan ser alterados sin autorización", "Garantizar que los datos estén disponibles en todo momento"],
+      "correctAnswer": "Asegurar que los datos sean precisos y no puedan ser alterados sin autorización",
+      "explanation": "La integridad se refiere a la protección de los datos contra la modificación o manipulación no autorizada. Se puede garantizar mediante el uso de hashes o firmas digitales."
+    },
+    {
+      "id": 70,
+      "question": "¿Qué es la 'autenticación de dos factores' (2FA)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Una contraseña que cambia cada dos minutos", "Un método de seguridad que requiere dos formas diferentes de verificación para acceder a una cuenta", "El uso de dos contraseñas para una sola cuenta", "Una técnica de cifrado que utiliza dos claves"],
+      "correctAnswer": "Un método de seguridad que requiere dos formas diferentes de verificación para acceder a una cuenta",
+      "explanation": "La 2FA requiere dos factores de autenticación, como algo que sabes (contraseña) y algo que tienes (un código de un teléfono móvil), para verificar tu identidad."
+    },
+    {
+      "id": 71,
+      "question": "¿Qué es un 'ataque de diccionario'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque que utiliza palabras de un diccionario para adivinar una contraseña", "Un ataque para robar diccionarios de datos", "Una técnica de cifrado que utiliza palabras del diccionario", "Un ataque que encripta los datos con palabras aleatorias"],
+      "correctAnswer": "Un ataque que utiliza palabras de un diccionario para adivinar una contraseña",
+      "explanation": "Un ataque de diccionario es una forma de ataque de fuerza bruta que se limita a probar contraseñas que son palabras comunes o frases predefinidas de un diccionario."
+    },
+    {
+      "id": 72,
+      "question": "¿Qué es 'splogging'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque de denegación de servicio que usa blogs", "La creación de blogs falsos para distribuir spam o malware", "Una vulnerabilidad en un CMS (Sistema de Gestión de Contenidos)", "La inyección de código malicioso en comentarios de blogs"],
+      "correctAnswer": "La creación de blogs falsos para distribuir spam o malware",
+      "explanation": "El 'splogging' es una forma de spam que utiliza blogs falsos creados automáticamente para publicar contenido irrelevante y enlaces a sitios web maliciosos."
+    },
+    {
+      "id": 73,
+      "question": "¿Qué es el 'hard-coding' de contraseñas?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Difícil",
+      "options": ["El uso de contraseñas muy fuertes", "El almacenamiento de contraseñas en archivos de texto plano", "La incrustación de contraseñas directamente en el código fuente de una aplicación", "El uso de un algoritmo de hashing muy lento"],
+      "correctAnswer": "La incrustación de contraseñas directamente en el código fuente de una aplicación",
+      "explanation": "El 'hard-coding' de contraseñas es una práctica de seguridad muy pobre. Si el código fuente se hace público, la contraseña se expone directamente a los atacantes."
+    },
+    {
+      "id": 74,
+      "question": "En la respuesta a incidentes, ¿qué es la 'contención'?",
+      "domain": "Análisis Forense",
+      "level": "Intermedio",
+      "options": ["El proceso de documentar el incidente", "La fase de investigar la causa raíz del incidente", "El proceso de aislar el sistema afectado para evitar que el ataque se propague", "La fase de recuperar los datos perdidos"],
+      "correctAnswer": "El proceso de aislar el sistema afectado para evitar que el ataque se propague",
+      "explanation": "La contención es un paso crítico en la respuesta a incidentes que busca limitar el daño y evitar que el ataque se extienda a otros sistemas."
+    },
+    {
+      "id": 75,
+      "question": "¿Qué herramienta de seguridad se utiliza para escanear vulnerabilidades en aplicaciones web?",
+      "domain": "Herramientas",
+      "level": "Intermedio",
+      "options": ["Wireshark", "Nmap", "Burp Suite", "Volatility"],
+      "correctAnswer": "Burp Suite",
+      "explanation": "Burp Suite es un software integrado para la prueba de penetración de aplicaciones web. Permite el escaneo, interceptación y modificación de peticiones HTTP."
+    },
+    {
+      "id": 76,
+      "question": "¿Qué es el 'Cross-Site Request Forgery' (CSRF)?",
+      "domain": "Pentesting Web",
+      "level": "Difícil",
+      "options": ["Un ataque para robar cookies de sesión", "Una vulnerabilidad que permite a un atacante inyectar scripts en una página web", "Un ataque que engaña al navegador de un usuario para que realice acciones no autorizadas en un sitio web", "Una vulnerabilidad que permite a un atacante acceder a directorios fuera de la carpeta raíz"],
+      "correctAnswer": "Un ataque que engaña al navegador de un usuario para que realice acciones no autorizadas en un sitio web",
+      "explanation": "En un ataque CSRF, un atacante obliga a un usuario autenticado a enviar una solicitud a un sitio web en su nombre, sin que el usuario sea consciente."
+    },
+    {
+      "id": 77,
+      "question": "¿Qué norma de seguridad de la información establece los requisitos para un sistema de gestión de seguridad de la información (SGSI)?",
+      "domain": "Protocolos y Normas",
+      "level": "Intermedio",
+      "options": ["ISO 27001", "PCI DSS", "GDPR", "HIPAA"],
+      "correctAnswer": "ISO 27001",
+      "explanation": "La norma ISO/IEC 27001 es un estándar internacional para la gestión de la seguridad de la información, que proporciona un marco para establecer, implementar, mantener y mejorar un SGSI."
+    },
+    {
+      "id": 78,
+      "question": "¿Qué es un 'proxy' de red?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un dispositivo que conecta dos redes diferentes", "Un servidor que actúa como intermediario para las solicitudes de los clientes a otros servidores", "Un tipo de malware que se propaga a través de la red", "Un protocolo de red para la transferencia de archivos"],
+      "correctAnswer": "Un servidor que actúa como intermediario para las solicitudes de los clientes a otros servidores",
+      "explanation": "Un proxy puede mejorar la seguridad al ocultar la dirección IP del cliente y filtrar el tráfico malicioso, o puede usarse para monitorear la actividad de la red."
+    },
+    {
+      "id": 79,
+      "question": "¿Qué es un 'spyware'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un software que encripta archivos para un rescate", "Un software malicioso que se propaga a través de la red", "Un software que monitorea y recopila la actividad del usuario sin su conocimiento", "Un tipo de virus que afecta a las bases de datos"],
+      "correctAnswer": "Un software que monitorea y recopila la actividad del usuario sin su conocimiento",
+      "explanation": "El spyware está diseñado para espiar la actividad del usuario, como las pulsaciones de teclas, los sitios web visitados y otra información confidencial."
+    },
+    {
+      "id": 80,
+      "question": "En el análisis forense de la memoria RAM, ¿qué es 'Volatilidad'?",
+      "domain": "Análisis Forense",
+      "level": "Difícil",
+      "options": ["Una herramienta para analizar archivos de disco", "Una propiedad de los datos que se borran cuando el sistema se apaga", "Una técnica para recuperar archivos borrados", "El estado de ánimo del investigador forense"],
+      "correctAnswer": "Una propiedad de los datos que se borran cuando el sistema se apaga",
+      "explanation": "La 'volatilidad' se refiere a la naturaleza temporal de los datos en la memoria RAM, que se pierde cuando el sistema se apaga. El análisis forense de la memoria volátil busca capturar estos datos antes de que se pierdan."
+    },
+    {
+      "id": 81,
+      "question": "¿Qué es 'PCI DSS'?",
+      "domain": "Protocolos y Normas",
+      "level": "Intermedio",
+      "options": ["Una norma de seguridad para aplicaciones web", "Un estándar de seguridad de datos para organizaciones que manejan tarjetas de pago", "Un protocolo de encriptación", "Una norma para la protección de la información de salud"],
+      "correctAnswer": "Un estándar de seguridad de datos para organizaciones que manejan tarjetas de pago",
+      "explanation": "El Estándar de Seguridad de Datos para la Industria de Tarjetas de Pago (PCI DSS) es un conjunto de normas que todas las empresas que aceptan, procesan, almacenan o transmiten información de tarjetas de crédito deben cumplir."
+    },
+    {
+      "id": 82,
+      "question": "¿Qué es la 'triangulación' en el análisis forense?",
+      "domain": "Análisis Forense",
+      "level": "Difícil",
+      "options": ["El uso de tres herramientas para el análisis de una misma evidencia", "El proceso de comparar y contrastar tres fuentes de datos diferentes para verificar la información", "El uso de la triangulación de señales para rastrear la ubicación de un atacante", "La técnica de romper una cadena de custodia"],
+      "correctAnswer": "El proceso de comparar y contrastar tres fuentes de datos diferentes para verificar la información",
+      "explanation": "La triangulación es una técnica de análisis que implica el uso de múltiples fuentes de evidencia para corroborar un hallazgo y aumentar la certeza del mismo."
+    },
+    {
+      "id": 83,
+      "question": "¿Qué es un 'ataque de fuerza bruta'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque que utiliza fuerza física para acceder a un servidor", "Un ataque que sobrecarga un servidor con peticiones", "Un método de prueba y error para adivinar contraseñas o claves", "Un ataque que modifica el código de una página web"],
+      "correctAnswer": "Un método de prueba y error para adivinar contraseñas o claves",
+      "explanation": "Un ataque de fuerza bruta es un intento sistemático y exhaustivo de probar cada combinación posible de caracteres hasta que se encuentra la correcta."
+    },
+    {
+      "id": 84,
+      "question": "¿Qué es un 'sniffer' de red?",
+      "domain": "Herramientas",
+      "level": "Básico",
+      "options": ["Un software que bloquea la conexión a Internet", "Un dispositivo de red que filtra el tráfico", "Un programa que captura y analiza paquetes de datos que fluyen a través de una red", "Un tipo de malware que roba contraseñas"],
+      "correctAnswer": "Un programa que captura y analiza paquetes de datos que fluyen a través de una red",
+      "explanation": "Un sniffer de red es una herramienta, como Wireshark, que captura y permite la inspección del tráfico de red que pasa por una interfaz. Es útil para el diagnóstico de problemas de red y el análisis de seguridad."
+    },
+    {
+      "id": 85,
+      "question": "¿Qué es un 'honeypot'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un sistema de encriptación muy seguro", "Un sistema de seguridad diseñado para atraer, atrapar y estudiar a los atacantes", "Una herramienta para analizar el tráfico de red", "Una base de datos de contraseñas seguras"],
+      "correctAnswer": "Un sistema de seguridad diseñado para atraer, atrapar y estudiar a los atacantes",
+      "explanation": "Un honeypot es un sistema o servicio señuelo diseñado para parecer vulnerable y atraer a los atacantes. Permite a los analistas de seguridad estudiar sus métodos y tácticas."
+    },
+    {
+      "id": 86,
+      "question": "¿Qué fase de la respuesta a incidentes se centra en eliminar la causa raíz del incidente?",
+      "domain": "Análisis Forense",
+      "level": "Intermedio",
+      "options": ["Detección", "Contención", "Erradicación", "Recuperación"],
+      "correctAnswer": "Erradicación",
+      "explanation": "La erradicación es la fase donde se elimina la causa raíz del problema para que no se vuelva a repetir el incidente. La contención se enfoca en limitar el daño."
+    },
+    {
+      "id": 87,
+      "question": "¿Qué es la 'ingeniería social'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["El uso de malware avanzado para hackear sistemas", "El uso de la persuasión y la manipulación para obtener acceso o información", "El estudio de la forma en que las personas usan las redes sociales", "La técnica de analizar el código de los programas"],
+      "correctAnswer": "El uso de la persuasión y la manipulación para obtener acceso o información",
+      "explanation": "La ingeniería social es el arte de manipular a las personas para que revelen información confidencial, a menudo a través del engaño."
+    },
+    {
+      "id": 88,
+      "question": "¿Qué es un 'ataque Man-in-the-Middle' (MitM)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Un ataque donde el atacante se coloca entre dos partes que se comunican para interceptar y/o alterar la comunicación", "Un ataque para obtener privilegios de administrador en un sistema", "Un ataque de fuerza bruta contra contraseñas", "Un ataque que se dirige a la red social de una víctima"],
+      "correctAnswer": "Un ataque donde el atacante se coloca entre dos partes que se comunican para interceptar y/o alterar la comunicación",
+      "explanation": "En un ataque MitM, un atacante se interpone en la comunicación entre dos partes legítimas para robar o modificar datos sin que ninguna de ellas lo sepa."
+    },
+    {
+      "id": 89,
+      "question": "¿Qué protocolo se utiliza para asegurar la comunicación en el navegador, indicado por 'https://'?",
+      "domain": "Protocolos y Normas",
+      "level": "Básico",
+      "options": ["HTTP", "SSL/TLS", "FTP", "DNS"],
+      "correctAnswer": "SSL/TLS",
+      "explanation": "HTTPS (Hypertext Transfer Protocol Secure) utiliza SSL (Secure Sockets Layer) o su sucesor, TLS (Transport Layer Security), para cifrar la comunicación entre el navegador y el servidor."
+    },
+    {
+      "id": 90,
+      "question": "¿Qué es la 'criptografía de clave pública'?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Intermedio",
+      "options": ["Un sistema que usa una sola clave para cifrar y descifrar", "Un sistema que usa una clave pública para cifrar y una clave privada para descifrar", "Un sistema de cifrado que solo funciona en redes locales", "Un algoritmo de cifrado que es muy rápido y simple"],
+      "correctAnswer": "Un sistema que usa una clave pública para cifrar y una clave privada para descifrar",
+      "explanation": "La criptografía de clave pública, también conocida como criptografía asimétrica, utiliza un par de claves. La clave pública se puede compartir, mientras que la clave privada se mantiene en secreto."
+    },
+    {
+      "id": 91,
+      "question": "¿Qué es un 'exploit'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un código que detecta vulnerabilidades en un sistema", "Un software que analiza el tráfico de red", "Una pieza de software, datos o secuencia de comandos que toma ventaja de una vulnerabilidad para causar un comportamiento inesperado", "Una técnica para engañar a los usuarios para que revelen información"],
+      "correctAnswer": "Una pieza de software, datos o secuencia de comandos que toma ventaja de una vulnerabilidad para causar un comportamiento inesperado",
+      "explanation": "Un exploit es un código malicioso que utiliza una vulnerabilidad conocida para comprometer un sistema, obtener acceso o ejecutar comandos."
+    },
+    {
+      "id": 92,
+      "question": "En el contexto de la 'tríada de la CIA', ¿qué es la 'integridad'?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Garantizar que los datos sean accesibles cuando se necesiten", "Proteger la información del acceso no autorizado", "Asegurar que los datos sean precisos y no puedan ser alterados sin autorización", "Garantizar que los datos estén disponibles en todo momento"],
+      "correctAnswer": "Asegurar que los datos sean precisos y no puedan ser alterados sin autorización",
+      "explanation": "La integridad se refiere a la protección de los datos contra la modificación o manipulación no autorizada. Se puede garantizar mediante el uso de hashes o firmas digitales."
+    },
+    {
+      "id": 93,
+      "question": "¿Qué es la 'autenticación de dos factores' (2FA)?",
+      "domain": "Análisis de Ciberseguridad",
+      "level": "Básico",
+      "options": ["Una contraseña que cambia cada dos minutos", "Un método de seguridad que requiere dos formas diferentes de verificación para acceder a una cuenta", "El uso de dos contraseñas para una sola cuenta", "Una técnica de cifrado que utiliza dos claves"],
+      "correctAnswer": "Un método de seguridad que requiere dos formas diferentes de verificación para acceder a una cuenta",
+      "explanation": "La 2FA requiere dos factores de autenticación, como algo que sabes (contraseña) y algo que tienes (un código de un teléfono móvil), para verificar tu identidad."
+    },
+    {
+      "id": 94,
+      "question": "¿Qué es un 'ataque de diccionario'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque que utiliza palabras de un diccionario para adivinar una contraseña", "Un ataque para robar diccionarios de datos", "Una técnica de cifrado que utiliza palabras del diccionario", "Un ataque que encripta los datos con palabras aleatorias"],
+      "correctAnswer": "Un ataque que utiliza palabras de un diccionario para adivinar una contraseña",
+      "explanation": "Un ataque de diccionario es una forma de ataque de fuerza bruta que se limita a probar contraseñas que son palabras comunes o frases predefinidas de un diccionario."
+    },
+    {
+      "id": 95,
+      "question": "¿Qué es 'splogging'?",
+      "domain": "Pentesting Web",
+      "level": "Intermedio",
+      "options": ["Un ataque de denegación de servicio que usa blogs", "La creación de blogs falsos para distribuir spam o malware", "Una vulnerabilidad en un CMS (Sistema de Gestión de Contenidos)", "La inyección de código malicioso en comentarios de blogs"],
+      "correctAnswer": "La creación de blogs falsos para distribuir spam o malware",
+      "explanation": "El 'splogging' es una forma de spam que utiliza blogs falsos creados automáticamente para publicar contenido irrelevante y enlaces a sitios web maliciosos."
+    },
+    {
+      "id": 96,
+      "question": "¿Qué es el 'hard-coding' de contraseñas?",
+      "domain": "Ingeniería de Ciberseguridad",
+      "level": "Difícil",
+      "options": ["El uso de contraseñas muy fuertes", "El almacenamiento de contraseñas en archivos de texto plano", "La incrustación de contraseñas directamente en el código fuente de una aplicación", "El uso de un algoritmo de hashing muy lento"],
+      "correctAnswer": "La incrustación de contraseñas directamente en el código fuente de una aplicación",
+      "explanation": "El 'hard-coding' de contraseñas es una práctica de seguridad muy pobre. Si el código fuente se hace público, la contraseña se expone directamente a los atacantes."
+    },
+    {
+      "id": 97,
+      "question": "En la respuesta a incidentes, ¿qué es la 'contención'?",
+      "domain": "Análisis Forense",
+      "level": "Intermedio",
+      "options": ["El proceso de documentar el incidente", "La fase de investigar la causa raíz del incidente", "El proceso de aislar el sistema afectado para evitar que el ataque se propague", "La fase de recuperar los datos perdidos"],
+      "correctAnswer": "El proceso de aislar el sistema afectado para evitar que el ataque se propague",
+      "explanation": "La contención es un paso crítico en la respuesta a incidentes que busca limitar el daño y evitar que el ataque se extienda a otros sistemas."
+    },
+    {
+      "id": 98,
+      "question": "¿Qué herramienta de seguridad se utiliza para escanear vulnerabilidades en aplicaciones web?",
+      "domain": "Herramientas",
+      "level": "Intermedio",
+      "options": ["Wireshark", "Nmap", "Burp Suite", "Volatility"],
+      "correctAnswer": "Burp Suite",
+      "explanation": "Burp Suite es un software integrado para la prueba de penetración de aplicaciones web. Permite el escaneo, interceptación y modificación de peticiones HTTP."
+    },
+    {
+      "id": 99,
+      "question": "¿Qué es el 'Cross-Site Request Forgery' (CSRF)?",
+      "domain": "Pentesting Web",
+      "level": "Difícil",
+      "options": ["Un ataque para robar cookies de sesión", "Una vulnerabilidad que permite a un atacante inyectar scripts en una página web", "Un ataque que engaña al navegador de un usuario para que realice acciones no autorizadas en un sitio web", "Una vulnerabilidad que permite a un atacante acceder a directorios fuera de la carpeta raíz"],
+      "correctAnswer": "Un ataque que engaña al navegador de un usuario para que realice acciones no autorizadas en un sitio web",
+      "explanation": "En un ataque CSRF, un atacante obliga a un usuario autenticado a enviar una solicitud a un sitio web en su nombre, sin que el usuario sea consciente."
+    },
+    {
+      "id": 100,
+      "question": "¿Qué norma de seguridad de la información establece los requisitos para un sistema de gestión de seguridad de la información (SGSI)?",
+      "domain": "Protocolos y Normas",
+      "level": "Intermedio",
+      "options": ["ISO 27001", "PCI DSS", "GDPR", "HIPAA"],
+      "correctAnswer": "ISO 27001",
+      "explanation": "La norma ISO/IEC 27001 es un estándar internacional para la gestión de la seguridad de la información, que proporciona un marco para establecer, implementar, mantener y mejorar un SGSI."
+    }
+  ]
+}
